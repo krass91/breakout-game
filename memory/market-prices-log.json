@@ -1,0 +1,10 @@
+{
+  "lastCheck": "2026-02-08T14:30:00+02:00",
+  "prices": {
+    "BTC": {
+      "current": 70854,
+      "criticalRange": [68000, 75000]
+    }
+  },
+  "notes": "Unable to fetch gold and silver prices - APIs failed. Only BTC from CoinGecko available."
+}
